@@ -1,5 +1,3 @@
-# python-control-flow-lab
-Unit4 Lab
 # Python Control Flow Lab 🐍
 
 Welcome to the **Control Flow Lab**! This repository contains a series of exercises designed to practice Python's conditional logic and looping structures.
